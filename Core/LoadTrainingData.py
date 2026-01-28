@@ -9,7 +9,7 @@ sys.path.insert(1, 'Core')
 
 # from Nets.Training import TrainModel
 import json, h5py , csv, copy , tqdm
-import numpy as np, tensorflow as tf, pandas as pd 
+import numpy as np, pandas as pd 
 import matplotlib.pyplot as plt 
 from Bio import SeqIO
 
@@ -106,6 +106,7 @@ class Evaluation():
 
 
     def eval_models(self,cnn_folder,output_path,x_data):
+        import tensorflow as tf
         outputs = []
         genomes = []
         for genome in os.listdir(cnn_folder):
