@@ -150,7 +150,7 @@ if __name__ == '__main__':
     db_folder = 'Data/ref_genomes_xcorr'
     tested_traces = 'Data/measured/EColi/segmentation-results.hdf5'
     save_folder = 'Data/measured/EColi'
-    INTERACTIVE = False
+    INTERACTIVE = True
     stretch_factor = np.arange(1.68, 1.77, 0.01)
     pixel_size = 78.6  
     wavelength = 590 
